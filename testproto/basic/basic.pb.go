@@ -1434,6 +1434,9 @@ func (x BasicMsg_MyEnum) MarshalProtoText() string {
 	return x.String()
 }
 func (x *BasicMsg_MapStringInt32FieldEntry) MarshalProtoText() string {
+	if x == nil {
+		return "MapStringInt32FieldEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "MapStringInt32FieldEntry")
 	if x.Key != "" {
@@ -1451,6 +1454,9 @@ func (x *BasicMsg_MapStringInt32FieldEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *BasicMsg_NestedMsg) MarshalProtoText() string {
+	if x == nil {
+		return "NestedMsg {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "NestedMsg")
 	if x.NestedInt32 != 0 {
@@ -1468,6 +1474,9 @@ func (x *BasicMsg_NestedMsg) String() string {
 	return x.MarshalProtoText()
 }
 func (x *BasicMsg) MarshalProtoText() string {
+	if x == nil {
+		return "BasicMsg {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "BasicMsg")
 	if x.Int32Field != 0 {

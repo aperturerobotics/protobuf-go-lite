@@ -357,6 +357,9 @@ func (m *Parent) SizeVT() (n int) {
 }
 
 func (x *Parent_Empty) MarshalProtoText() string {
+	if x == nil {
+		return "Empty {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	protobuf_go_lite.TextStartMessage(&sb, "Empty")
 	return protobuf_go_lite.TextFinishMessage(&sb)
@@ -366,6 +369,9 @@ func (x *Parent_Empty) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Parent) MarshalProtoText() string {
+	if x == nil {
+		return "Parent {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Parent")
 	if x.Empty != nil {

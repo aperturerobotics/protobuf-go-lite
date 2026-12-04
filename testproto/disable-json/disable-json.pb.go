@@ -339,6 +339,9 @@ func (m *MessageDisableJson_World) SizeVT() (n int) {
 	return n
 }
 func (x *MessageDisableJson) MarshalProtoText() string {
+	if x == nil {
+		return "MessageDisableJson {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "MessageDisableJson")
 	switch body := x.Body.(type) {

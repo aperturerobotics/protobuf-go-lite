@@ -622,6 +622,9 @@ func (x ExampleEnum) MarshalProtoText() string {
 	return x.String()
 }
 func (x *EchoMsg) MarshalProtoText() string {
+	if x == nil {
+		return "EchoMsg {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "EchoMsg")
 	if x.Body != "" {

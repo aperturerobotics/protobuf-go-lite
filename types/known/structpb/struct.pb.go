@@ -1435,6 +1435,9 @@ func (x NullValue) MarshalProtoText() string {
 	return x.String()
 }
 func (x *Struct_FieldsEntry) MarshalProtoText() string {
+	if x == nil {
+		return "FieldsEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FieldsEntry")
 	if x.Key != "" {
@@ -1452,6 +1455,9 @@ func (x *Struct_FieldsEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Struct) MarshalProtoText() string {
+	if x == nil {
+		return "Struct {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Struct")
 	if len(x.Fields) > 0 {
@@ -1476,6 +1482,9 @@ func (x *Struct) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Value) MarshalProtoText() string {
+	if x == nil {
+		return "Value {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Value")
 	switch body := x.Kind.(type) {
@@ -1513,6 +1522,9 @@ func (x *Value) String() string {
 	return x.MarshalProtoText()
 }
 func (x *ListValue) MarshalProtoText() string {
+	if x == nil {
+		return "ListValue {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "ListValue")
 	if len(x.Values) > 0 {

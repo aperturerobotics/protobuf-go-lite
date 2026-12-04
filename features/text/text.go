@@ -98,6 +98,7 @@ func (g *textGenerator) genMessage(message *protogen.Message) {
 	}
 	// Generate message text marshaling code
 	g.P("func (x *", message.GoIdent, ") MarshalProtoText() string {")
+	g.genNilText(message)
 	g.P("var sb ", g.QualifiedGoIdent(stringsPackage.Ident("Builder")))
 	g.P("sb.WriteString(\"", message.Desc.Name(), " {\")")
 
@@ -133,8 +134,18 @@ func (g *textGenerator) genMessage(message *protogen.Message) {
 	g.P("}")
 }
 
+// genNilText prints a nil message as the empty message, as the text of a nil
+// list element and google.golang.org/protobuf print it, instead of reading
+// the fields of a nil receiver.
+func (g *textGenerator) genNilText(message *protogen.Message) {
+	g.P("if x == nil {")
+	g.P("return \"", message.Desc.Name(), " {}\"")
+	g.P("}")
+}
+
 func (g *textGenerator) genMessageHelper(message *protogen.Message) {
 	g.P("func (x *", message.GoIdent, ") MarshalProtoText() string {")
+	g.genNilText(message)
 	g.P("var sb ", g.Helper("TextBuilder"))
 	if len(message.Fields) == 0 {
 		g.P(g.Helper("TextStartMessage"), "(&sb, \"", message.Desc.Name(), "\")")

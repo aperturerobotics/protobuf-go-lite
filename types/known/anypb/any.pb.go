@@ -320,6 +320,9 @@ func (m *Any) SizeVT() (n int) {
 }
 
 func (x *Any) MarshalProtoText() string {
+	if x == nil {
+		return "Any {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Any")
 	if x.TypeUrl != "" {

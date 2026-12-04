@@ -1512,6 +1512,9 @@ func (x Edition2024Fixture_State) MarshalProtoText() string {
 	return x.String()
 }
 func (x *Edition2024Fixture_Nested) MarshalProtoText() string {
+	if x == nil {
+		return "Nested {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Nested")
 	if x.Name != nil {
@@ -1529,6 +1532,9 @@ func (x *Edition2024Fixture_Nested) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Edition2024Fixture_DelimitedGroup) MarshalProtoText() string {
+	if x == nil {
+		return "DelimitedGroup {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "DelimitedGroup")
 	if x.Label != nil {
@@ -1542,6 +1548,9 @@ func (x *Edition2024Fixture_DelimitedGroup) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Edition2024Fixture_NestedMapEntry) MarshalProtoText() string {
+	if x == nil {
+		return "NestedMapEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "NestedMapEntry")
 	if x.Key != nil {
@@ -1559,6 +1568,9 @@ func (x *Edition2024Fixture_NestedMapEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Edition2024Fixture) MarshalProtoText() string {
+	if x == nil {
+		return "Edition2024Fixture {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Edition2024Fixture")
 	if x.ExplicitInt32 != nil {

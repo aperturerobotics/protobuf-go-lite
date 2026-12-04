@@ -825,6 +825,9 @@ func (x SimpleEnum) MarshalProtoText() string {
 	return x.String()
 }
 func (x *OptionalFieldInProto3) MarshalProtoText() string {
+	if x == nil {
+		return "OptionalFieldInProto3 {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "OptionalFieldInProto3")
 	if x.OptionalInt32 != nil {

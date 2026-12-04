@@ -186,6 +186,9 @@ func (m *SourceContext) SizeVT() (n int) {
 }
 
 func (x *SourceContext) MarshalProtoText() string {
+	if x == nil {
+		return "SourceContext {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "SourceContext")
 	if x.FileName != "" {

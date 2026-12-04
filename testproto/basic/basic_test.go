@@ -162,19 +162,12 @@ func TestBasicProtoTextRepeatedAndMap(t *testing.T) {
 }
 
 func TestBasicStringDefaultValues(t *testing.T) {
-	// Create a BasicMsg with default values
-	basic := &BasicMsg{}
-
-	// Convert to string format
-	textData := strings.TrimSpace(basic.String())
-	t.Logf("String representation with default values:\n%s", textData)
-
-	// Expected output
+	// A message with default values and a nil message both print as empty.
 	expected := "BasicMsg {}"
-
-	// Verify that the output matches the expected output
-	if textData != expected {
-		t.Errorf("Expected output for default values to be:\n%s\nGot:\n%s", expected, textData)
+	for name, basic := range map[string]*BasicMsg{"default": {}, "nil": nil} {
+		if textData := strings.TrimSpace(basic.String()); textData != expected {
+			t.Errorf("%s message: expected %q, got %q", name, expected, textData)
+		}
 	}
 }
 

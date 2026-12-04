@@ -4974,6 +4974,9 @@ func (m *EnumMessage) SizeVT() (n int) {
 }
 
 func (x *DoubleMessage) MarshalProtoText() string {
+	if x == nil {
+		return "DoubleMessage {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "DoubleMessage")
 	if x.RequiredField != nil {
@@ -5007,6 +5010,9 @@ func (x *DoubleMessage) String() string {
 	return x.MarshalProtoText()
 }
 func (x *FloatMessage) MarshalProtoText() string {
+	if x == nil {
+		return "FloatMessage {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FloatMessage")
 	if x.RequiredField != nil {
@@ -5040,6 +5046,9 @@ func (x *FloatMessage) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Int32Message) MarshalProtoText() string {
+	if x == nil {
+		return "Int32Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Int32Message")
 	if x.RequiredField != nil {
@@ -5073,6 +5082,9 @@ func (x *Int32Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Int64Message) MarshalProtoText() string {
+	if x == nil {
+		return "Int64Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Int64Message")
 	if x.RequiredField != nil {
@@ -5106,6 +5118,9 @@ func (x *Int64Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Uint32Message) MarshalProtoText() string {
+	if x == nil {
+		return "Uint32Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Uint32Message")
 	if x.RequiredField != nil {
@@ -5139,6 +5154,9 @@ func (x *Uint32Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Uint64Message) MarshalProtoText() string {
+	if x == nil {
+		return "Uint64Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Uint64Message")
 	if x.RequiredField != nil {
@@ -5172,6 +5190,9 @@ func (x *Uint64Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Sint32Message) MarshalProtoText() string {
+	if x == nil {
+		return "Sint32Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Sint32Message")
 	if x.RequiredField != nil {
@@ -5205,6 +5226,9 @@ func (x *Sint32Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Sint64Message) MarshalProtoText() string {
+	if x == nil {
+		return "Sint64Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Sint64Message")
 	if x.RequiredField != nil {
@@ -5238,6 +5262,9 @@ func (x *Sint64Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Fixed32Message) MarshalProtoText() string {
+	if x == nil {
+		return "Fixed32Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Fixed32Message")
 	if x.RequiredField != nil {
@@ -5271,6 +5298,9 @@ func (x *Fixed32Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Fixed64Message) MarshalProtoText() string {
+	if x == nil {
+		return "Fixed64Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Fixed64Message")
 	if x.RequiredField != nil {
@@ -5304,6 +5334,9 @@ func (x *Fixed64Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Sfixed32Message) MarshalProtoText() string {
+	if x == nil {
+		return "Sfixed32Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Sfixed32Message")
 	if x.RequiredField != nil {
@@ -5337,6 +5370,9 @@ func (x *Sfixed32Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Sfixed64Message) MarshalProtoText() string {
+	if x == nil {
+		return "Sfixed64Message {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Sfixed64Message")
 	if x.RequiredField != nil {
@@ -5370,6 +5406,9 @@ func (x *Sfixed64Message) String() string {
 	return x.MarshalProtoText()
 }
 func (x *BoolMessage) MarshalProtoText() string {
+	if x == nil {
+		return "BoolMessage {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "BoolMessage")
 	if x.RequiredField != nil {
@@ -5403,6 +5442,9 @@ func (x *BoolMessage) String() string {
 	return x.MarshalProtoText()
 }
 func (x *StringMessage) MarshalProtoText() string {
+	if x == nil {
+		return "StringMessage {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "StringMessage")
 	if x.RequiredField != nil {
@@ -5428,6 +5470,9 @@ func (x *StringMessage) String() string {
 	return x.MarshalProtoText()
 }
 func (x *BytesMessage) MarshalProtoText() string {
+	if x == nil {
+		return "BytesMessage {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "BytesMessage")
 	if x.RequiredField != nil {
@@ -5456,6 +5501,9 @@ func (x EnumMessage_Num) MarshalProtoText() string {
 	return x.String()
 }
 func (x *EnumMessage) MarshalProtoText() string {
+	if x == nil {
+		return "EnumMessage {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "EnumMessage")
 	if x.RequiredField != nil {

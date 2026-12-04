@@ -1753,6 +1753,9 @@ func (x Kind) MarshalProtoText() string {
 	return x.String()
 }
 func (x *Page_NamedEntry) MarshalProtoText() string {
+	if x == nil {
+		return "NamedEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "NamedEntry")
 	if x.Key != "" {
@@ -1770,6 +1773,9 @@ func (x *Page_NamedEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Page) MarshalProtoText() string {
+	if x == nil {
+		return "Page {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Page")
 	if x.Level != 0 {
@@ -1885,6 +1891,9 @@ func (x *Page) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Entry) MarshalProtoText() string {
+	if x == nil {
+		return "Entry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Entry")
 	if len(x.Key) != 0 {

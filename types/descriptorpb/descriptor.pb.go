@@ -14123,6 +14123,9 @@ func (x Edition) MarshalProtoText() string {
 	return x.String()
 }
 func (x *FileDescriptorSet) MarshalProtoText() string {
+	if x == nil {
+		return "FileDescriptorSet {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FileDescriptorSet")
 	if len(x.File) > 0 {
@@ -14144,6 +14147,9 @@ func (x *FileDescriptorSet) String() string {
 	return x.MarshalProtoText()
 }
 func (x *FileDescriptorProto) MarshalProtoText() string {
+	if x == nil {
+		return "FileDescriptorProto {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FileDescriptorProto")
 	if x.Name != nil {
@@ -14249,6 +14255,9 @@ func (x *FileDescriptorProto) String() string {
 	return x.MarshalProtoText()
 }
 func (x *DescriptorProto_ExtensionRange) MarshalProtoText() string {
+	if x == nil {
+		return "ExtensionRange {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "ExtensionRange")
 	if x.Start != nil {
@@ -14270,6 +14279,9 @@ func (x *DescriptorProto_ExtensionRange) String() string {
 	return x.MarshalProtoText()
 }
 func (x *DescriptorProto_ReservedRange) MarshalProtoText() string {
+	if x == nil {
+		return "ReservedRange {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "ReservedRange")
 	if x.Start != nil {
@@ -14287,6 +14299,9 @@ func (x *DescriptorProto_ReservedRange) String() string {
 	return x.MarshalProtoText()
 }
 func (x *DescriptorProto) MarshalProtoText() string {
+	if x == nil {
+		return "DescriptorProto {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "DescriptorProto")
 	if x.Name != nil {
@@ -14399,6 +14414,9 @@ func (x ExtensionRangeOptions_VerificationState) MarshalProtoText() string {
 	return x.String()
 }
 func (x *ExtensionRangeOptions_Declaration) MarshalProtoText() string {
+	if x == nil {
+		return "Declaration {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Declaration")
 	if x.Number != nil {
@@ -14428,6 +14446,9 @@ func (x *ExtensionRangeOptions_Declaration) String() string {
 	return x.MarshalProtoText()
 }
 func (x *ExtensionRangeOptions) MarshalProtoText() string {
+	if x == nil {
+		return "ExtensionRangeOptions {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "ExtensionRangeOptions")
 	if len(x.Declaration) > 0 {
@@ -14475,6 +14496,9 @@ func (x FieldDescriptorProto_Label) MarshalProtoText() string {
 	return x.String()
 }
 func (x *FieldDescriptorProto) MarshalProtoText() string {
+	if x == nil {
+		return "FieldDescriptorProto {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FieldDescriptorProto")
 	if x.Name != nil {
@@ -14528,6 +14552,9 @@ func (x *FieldDescriptorProto) String() string {
 	return x.MarshalProtoText()
 }
 func (x *OneofDescriptorProto) MarshalProtoText() string {
+	if x == nil {
+		return "OneofDescriptorProto {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "OneofDescriptorProto")
 	if x.Name != nil {
@@ -14545,6 +14572,9 @@ func (x *OneofDescriptorProto) String() string {
 	return x.MarshalProtoText()
 }
 func (x *EnumDescriptorProto_EnumReservedRange) MarshalProtoText() string {
+	if x == nil {
+		return "EnumReservedRange {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "EnumReservedRange")
 	if x.Start != nil {
@@ -14562,6 +14592,9 @@ func (x *EnumDescriptorProto_EnumReservedRange) String() string {
 	return x.MarshalProtoText()
 }
 func (x *EnumDescriptorProto) MarshalProtoText() string {
+	if x == nil {
+		return "EnumDescriptorProto {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "EnumDescriptorProto")
 	if x.Name != nil {
@@ -14611,6 +14644,9 @@ func (x *EnumDescriptorProto) String() string {
 	return x.MarshalProtoText()
 }
 func (x *EnumValueDescriptorProto) MarshalProtoText() string {
+	if x == nil {
+		return "EnumValueDescriptorProto {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "EnumValueDescriptorProto")
 	if x.Name != nil {
@@ -14632,6 +14668,9 @@ func (x *EnumValueDescriptorProto) String() string {
 	return x.MarshalProtoText()
 }
 func (x *ServiceDescriptorProto) MarshalProtoText() string {
+	if x == nil {
+		return "ServiceDescriptorProto {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "ServiceDescriptorProto")
 	if x.Name != nil {
@@ -14661,6 +14700,9 @@ func (x *ServiceDescriptorProto) String() string {
 	return x.MarshalProtoText()
 }
 func (x *MethodDescriptorProto) MarshalProtoText() string {
+	if x == nil {
+		return "MethodDescriptorProto {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "MethodDescriptorProto")
 	if x.Name != nil {
@@ -14697,6 +14739,9 @@ func (x FileOptions_OptimizeMode) MarshalProtoText() string {
 	return x.String()
 }
 func (x *FileOptions) MarshalProtoText() string {
+	if x == nil {
+		return "FileOptions {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FileOptions")
 	if x.JavaPackage != nil {
@@ -14798,6 +14843,9 @@ func (x *FileOptions) String() string {
 	return x.MarshalProtoText()
 }
 func (x *MessageOptions) MarshalProtoText() string {
+	if x == nil {
+		return "MessageOptions {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "MessageOptions")
 	if x.MessageSetWireFormat != nil {
@@ -14855,6 +14903,9 @@ func (x FieldOptions_OptionTargetType) MarshalProtoText() string {
 	return x.String()
 }
 func (x *FieldOptions_EditionDefault) MarshalProtoText() string {
+	if x == nil {
+		return "EditionDefault {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "EditionDefault")
 	if x.Value != nil {
@@ -14872,6 +14923,9 @@ func (x *FieldOptions_EditionDefault) String() string {
 	return x.MarshalProtoText()
 }
 func (x *FieldOptions) MarshalProtoText() string {
+	if x == nil {
+		return "FieldOptions {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FieldOptions")
 	if x.Ctype != nil {
@@ -14953,6 +15007,9 @@ func (x *FieldOptions) String() string {
 	return x.MarshalProtoText()
 }
 func (x *OneofOptions) MarshalProtoText() string {
+	if x == nil {
+		return "OneofOptions {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "OneofOptions")
 	if x.Features != nil {
@@ -14978,6 +15035,9 @@ func (x *OneofOptions) String() string {
 	return x.MarshalProtoText()
 }
 func (x *EnumOptions) MarshalProtoText() string {
+	if x == nil {
+		return "EnumOptions {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "EnumOptions")
 	if x.AllowAlias != nil {
@@ -15015,6 +15075,9 @@ func (x *EnumOptions) String() string {
 	return x.MarshalProtoText()
 }
 func (x *EnumValueOptions) MarshalProtoText() string {
+	if x == nil {
+		return "EnumValueOptions {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "EnumValueOptions")
 	if x.Deprecated != nil {
@@ -15048,6 +15111,9 @@ func (x *EnumValueOptions) String() string {
 	return x.MarshalProtoText()
 }
 func (x *ServiceOptions) MarshalProtoText() string {
+	if x == nil {
+		return "ServiceOptions {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "ServiceOptions")
 	if x.Deprecated != nil {
@@ -15080,6 +15146,9 @@ func (x MethodOptions_IdempotencyLevel) MarshalProtoText() string {
 	return x.String()
 }
 func (x *MethodOptions) MarshalProtoText() string {
+	if x == nil {
+		return "MethodOptions {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "MethodOptions")
 	if x.Deprecated != nil {
@@ -15113,6 +15182,9 @@ func (x *MethodOptions) String() string {
 	return x.MarshalProtoText()
 }
 func (x *UninterpretedOption_NamePart) MarshalProtoText() string {
+	if x == nil {
+		return "NamePart {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "NamePart")
 	if x.NamePart != nil {
@@ -15130,6 +15202,9 @@ func (x *UninterpretedOption_NamePart) String() string {
 	return x.MarshalProtoText()
 }
 func (x *UninterpretedOption) MarshalProtoText() string {
+	if x == nil {
+		return "UninterpretedOption {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "UninterpretedOption")
 	if len(x.Name) > 0 {
@@ -15193,6 +15268,9 @@ func (x FeatureSet_JsonFormat) MarshalProtoText() string {
 	return x.String()
 }
 func (x *FeatureSet) MarshalProtoText() string {
+	if x == nil {
+		return "FeatureSet {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FeatureSet")
 	if x.FieldPresence != nil {
@@ -15226,6 +15304,9 @@ func (x *FeatureSet) String() string {
 	return x.MarshalProtoText()
 }
 func (x *FeatureSetDefaults_FeatureSetEditionDefault) MarshalProtoText() string {
+	if x == nil {
+		return "FeatureSetEditionDefault {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FeatureSetEditionDefault")
 	if x.Features != nil {
@@ -15243,6 +15324,9 @@ func (x *FeatureSetDefaults_FeatureSetEditionDefault) String() string {
 	return x.MarshalProtoText()
 }
 func (x *FeatureSetDefaults) MarshalProtoText() string {
+	if x == nil {
+		return "FeatureSetDefaults {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FeatureSetDefaults")
 	if len(x.Defaults) > 0 {
@@ -15272,6 +15356,9 @@ func (x *FeatureSetDefaults) String() string {
 	return x.MarshalProtoText()
 }
 func (x *SourceCodeInfo_Location) MarshalProtoText() string {
+	if x == nil {
+		return "Location {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Location")
 	if len(x.Path) > 0 {
@@ -15313,6 +15400,9 @@ func (x *SourceCodeInfo_Location) String() string {
 	return x.MarshalProtoText()
 }
 func (x *SourceCodeInfo) MarshalProtoText() string {
+	if x == nil {
+		return "SourceCodeInfo {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "SourceCodeInfo")
 	if len(x.Location) > 0 {
@@ -15337,6 +15427,9 @@ func (x GeneratedCodeInfo_Annotation_Semantic) MarshalProtoText() string {
 	return x.String()
 }
 func (x *GeneratedCodeInfo_Annotation) MarshalProtoText() string {
+	if x == nil {
+		return "Annotation {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Annotation")
 	if len(x.Path) > 0 {
@@ -15370,6 +15463,9 @@ func (x *GeneratedCodeInfo_Annotation) String() string {
 	return x.MarshalProtoText()
 }
 func (x *GeneratedCodeInfo) MarshalProtoText() string {
+	if x == nil {
+		return "GeneratedCodeInfo {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "GeneratedCodeInfo")
 	if len(x.Annotation) > 0 {

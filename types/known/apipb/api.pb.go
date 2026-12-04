@@ -966,6 +966,9 @@ func (m *Mixin) SizeVT() (n int) {
 }
 
 func (x *Api) MarshalProtoText() string {
+	if x == nil {
+		return "Api {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Api")
 	if x.Name != "" {
@@ -1027,6 +1030,9 @@ func (x *Api) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Method) MarshalProtoText() string {
+	if x == nil {
+		return "Method {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Method")
 	if x.Name != "" {
@@ -1072,6 +1078,9 @@ func (x *Method) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Mixin) MarshalProtoText() string {
+	if x == nil {
+		return "Mixin {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Mixin")
 	if x.Name != "" {

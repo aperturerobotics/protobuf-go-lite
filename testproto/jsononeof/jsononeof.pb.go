@@ -840,6 +840,9 @@ func (m *Interleaved_ChildValue) SizeVT() (n int) {
 	return n
 }
 func (x *Child) MarshalProtoText() string {
+	if x == nil {
+		return "Child {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Child")
 	if x.Value != "" {
@@ -853,6 +856,9 @@ func (x *Child) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Interleaved) MarshalProtoText() string {
+	if x == nil {
+		return "Interleaved {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Interleaved")
 	if x.Before != "" {

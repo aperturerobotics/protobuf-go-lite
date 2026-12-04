@@ -650,6 +650,9 @@ func (m *MsgWithMaps) SizeVT() (n int) {
 }
 
 func (x *MsgWithMaps_StringKeysEntry) MarshalProtoText() string {
+	if x == nil {
+		return "StringKeysEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "StringKeysEntry")
 	if x.Key != "" {
@@ -667,6 +670,9 @@ func (x *MsgWithMaps_StringKeysEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *MsgWithMaps_IntKeysEntry) MarshalProtoText() string {
+	if x == nil {
+		return "IntKeysEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "IntKeysEntry")
 	if x.Key != 0 {
@@ -684,6 +690,9 @@ func (x *MsgWithMaps_IntKeysEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *MsgWithMaps_BoolKeysEntry) MarshalProtoText() string {
+	if x == nil {
+		return "BoolKeysEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "BoolKeysEntry")
 	if x.Key != false {
@@ -701,6 +710,9 @@ func (x *MsgWithMaps_BoolKeysEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *MsgWithMaps) MarshalProtoText() string {
+	if x == nil {
+		return "MsgWithMaps {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "MsgWithMaps")
 	if len(x.StringKeys) > 0 {

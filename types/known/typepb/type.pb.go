@@ -1644,6 +1644,9 @@ func (x Syntax) MarshalProtoText() string {
 	return x.String()
 }
 func (x *Type) MarshalProtoText() string {
+	if x == nil {
+		return "Type {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Type")
 	if x.Name != "" {
@@ -1707,6 +1710,9 @@ func (x Field_Cardinality) MarshalProtoText() string {
 	return x.String()
 }
 func (x *Field) MarshalProtoText() string {
+	if x == nil {
+		return "Field {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Field")
 	if x.Kind != 0 {
@@ -1764,6 +1770,9 @@ func (x *Field) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Enum) MarshalProtoText() string {
+	if x == nil {
+		return "Enum {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Enum")
 	if x.Name != "" {
@@ -1813,6 +1822,9 @@ func (x *Enum) String() string {
 	return x.MarshalProtoText()
 }
 func (x *EnumValue) MarshalProtoText() string {
+	if x == nil {
+		return "EnumValue {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "EnumValue")
 	if x.Name != "" {
@@ -1842,6 +1854,9 @@ func (x *EnumValue) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Option) MarshalProtoText() string {
+	if x == nil {
+		return "Option {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Option")
 	if x.Name != "" {

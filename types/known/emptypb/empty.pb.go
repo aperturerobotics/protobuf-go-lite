@@ -166,6 +166,9 @@ func (m *Empty) SizeVT() (n int) {
 }
 
 func (x *Empty) MarshalProtoText() string {
+	if x == nil {
+		return "Empty {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	protobuf_go_lite.TextStartMessage(&sb, "Empty")
 	return protobuf_go_lite.TextFinishMessage(&sb)

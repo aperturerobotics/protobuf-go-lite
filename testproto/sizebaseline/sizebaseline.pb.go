@@ -2542,6 +2542,9 @@ func (x SizeBaseline_State) MarshalProtoText() string {
 	return x.String()
 }
 func (x *SizeBaseline_Nested) MarshalProtoText() string {
+	if x == nil {
+		return "Nested {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Nested")
 	if x.Name != nil {
@@ -2567,6 +2570,9 @@ func (x *SizeBaseline_Nested) String() string {
 	return x.MarshalProtoText()
 }
 func (x *SizeBaseline_NestedByNameEntry) MarshalProtoText() string {
+	if x == nil {
+		return "NestedByNameEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "NestedByNameEntry")
 	if x.Key != nil {
@@ -2584,6 +2590,9 @@ func (x *SizeBaseline_NestedByNameEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *SizeBaseline_NestedByIdEntry) MarshalProtoText() string {
+	if x == nil {
+		return "NestedByIdEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "NestedByIdEntry")
 	if x.Key != nil {
@@ -2601,6 +2610,9 @@ func (x *SizeBaseline_NestedByIdEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *SizeBaseline) MarshalProtoText() string {
+	if x == nil {
+		return "SizeBaseline {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "SizeBaseline")
 	if x.ExplicitInt32 != nil {

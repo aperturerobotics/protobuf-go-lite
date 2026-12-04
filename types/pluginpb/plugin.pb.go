@@ -1596,6 +1596,9 @@ func (m *CodeGeneratorResponse) SizeVT() (n int) {
 }
 
 func (x *Version) MarshalProtoText() string {
+	if x == nil {
+		return "Version {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Version")
 	if x.Major != nil {
@@ -1621,6 +1624,9 @@ func (x *Version) String() string {
 	return x.MarshalProtoText()
 }
 func (x *CodeGeneratorRequest) MarshalProtoText() string {
+	if x == nil {
+		return "CodeGeneratorRequest {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "CodeGeneratorRequest")
 	if len(x.FileToGenerate) > 0 {
@@ -1673,6 +1679,9 @@ func (x CodeGeneratorResponse_Feature) MarshalProtoText() string {
 	return x.String()
 }
 func (x *CodeGeneratorResponse_File) MarshalProtoText() string {
+	if x == nil {
+		return "File {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "File")
 	if x.Name != nil {
@@ -1698,6 +1707,9 @@ func (x *CodeGeneratorResponse_File) String() string {
 	return x.MarshalProtoText()
 }
 func (x *CodeGeneratorResponse) MarshalProtoText() string {
+	if x == nil {
+		return "CodeGeneratorResponse {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "CodeGeneratorResponse")
 	if x.Error != nil {

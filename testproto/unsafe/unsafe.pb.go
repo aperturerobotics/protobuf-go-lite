@@ -2235,6 +2235,9 @@ func (m *UnsafeTest_Sub5_) SizeVT() (n int) {
 	return n
 }
 func (x *UnsafeTest_Sub1) MarshalProtoText() string {
+	if x == nil {
+		return "Sub1 {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Sub1")
 	if x.S != "" {
@@ -2252,6 +2255,9 @@ func (x *UnsafeTest_Sub1) String() string {
 	return x.MarshalProtoText()
 }
 func (x *UnsafeTest_Sub2) MarshalProtoText() string {
+	if x == nil {
+		return "Sub2 {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Sub2")
 	if len(x.S) > 0 {
@@ -2277,6 +2283,9 @@ func (x *UnsafeTest_Sub2) String() string {
 	return x.MarshalProtoText()
 }
 func (x *UnsafeTest_Sub3_FooEntry) MarshalProtoText() string {
+	if x == nil {
+		return "FooEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FooEntry")
 	if x.Key != "" {
@@ -2294,6 +2303,9 @@ func (x *UnsafeTest_Sub3_FooEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *UnsafeTest_Sub3) MarshalProtoText() string {
+	if x == nil {
+		return "Sub3 {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Sub3")
 	if len(x.Foo) > 0 {
@@ -2314,6 +2326,9 @@ func (x *UnsafeTest_Sub3) String() string {
 	return x.MarshalProtoText()
 }
 func (x *UnsafeTest_Sub4) MarshalProtoText() string {
+	if x == nil {
+		return "Sub4 {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Sub4")
 	switch body := x.Foo.(type) {
@@ -2331,6 +2346,9 @@ func (x *UnsafeTest_Sub4) String() string {
 	return x.MarshalProtoText()
 }
 func (x *UnsafeTest_Sub5_FooEntry) MarshalProtoText() string {
+	if x == nil {
+		return "FooEntry {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "FooEntry")
 	if x.Key != "" {
@@ -2348,6 +2366,9 @@ func (x *UnsafeTest_Sub5_FooEntry) String() string {
 	return x.MarshalProtoText()
 }
 func (x *UnsafeTest_Sub5) MarshalProtoText() string {
+	if x == nil {
+		return "Sub5 {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Sub5")
 	if len(x.Foo) > 0 {
@@ -2368,6 +2389,9 @@ func (x *UnsafeTest_Sub5) String() string {
 	return x.MarshalProtoText()
 }
 func (x *UnsafeTest) MarshalProtoText() string {
+	if x == nil {
+		return "UnsafeTest {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "UnsafeTest")
 	switch body := x.Sub.(type) {

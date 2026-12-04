@@ -456,6 +456,9 @@ func (m *Ref) SizeVT() (n int) {
 }
 
 func (x *Digest) MarshalProtoText() string {
+	if x == nil {
+		return "Digest {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Digest")
 	if x.Kind != 0 {
@@ -473,6 +476,9 @@ func (x *Digest) String() string {
 	return x.MarshalProtoText()
 }
 func (x *Ref) MarshalProtoText() string {
+	if x == nil {
+		return "Ref {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "Ref")
 	if x.Digest != nil {

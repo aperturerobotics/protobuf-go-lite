@@ -981,6 +981,9 @@ func (m *MessageWithWKT) SizeVT() (n int) {
 }
 
 func (x *MessageWithWKT) MarshalProtoText() string {
+	if x == nil {
+		return "MessageWithWKT {}"
+	}
 	var sb protobuf_go_lite.TextBuilder
 	initialLen := protobuf_go_lite.TextStartMessage(&sb, "MessageWithWKT")
 	if x.Any != nil {
