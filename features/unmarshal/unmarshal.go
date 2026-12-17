@@ -980,7 +980,9 @@ func (p *unmarshal) message(message *protogen.Message) {
 	p.P(`return `, p.Ident("io", `ErrUnexpectedEOF`))
 	p.P(`}`)
 	// NOTE: extensions are not supported.
-	p.P(`m.unknownFields = append(m.unknownFields, dAtA[iNdEx:iNdEx+skippy]...)`)
+	if !p.Config.DiscardUnknown {
+		p.P(`m.unknownFields = append(m.unknownFields, dAtA[iNdEx:iNdEx+skippy]...)`)
+	}
 	p.P(`iNdEx += skippy`)
 	p.P(`}`)
 	p.P(`}`)

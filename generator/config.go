@@ -12,6 +12,8 @@ type Config struct {
 	BuildTag string
 	// Registry generates init-time message constructor and option registration.
 	Registry bool
+	// DiscardUnknown skips unknown fields during binary unmarshaling.
+	DiscardUnknown bool
 }
 
 // CodegenMode names how generated methods encode, decode, clone and compare
