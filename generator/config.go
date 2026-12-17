@@ -12,6 +12,9 @@ type Config struct {
 	BuildTag string
 	// Registry generates init-time message constructor and option registration.
 	Registry bool
+	// DiscardUnknown makes UnmarshalVT and UnmarshalVTUnsafe validate and skip
+	// unknown fields instead of appending them to unknownFields.
+	DiscardUnknown bool
 }
 
 // CodegenMode names how generated methods encode, decode, clone and compare

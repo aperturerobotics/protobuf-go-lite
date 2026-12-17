@@ -83,6 +83,54 @@ func TestCodegenModeUnrolledUsesPreviousMethodShape(t *testing.T) {
 	})
 }
 
+func TestDiscardUnknown(t *testing.T) {
+	for _, tc := range []struct {
+		name string
+		opts []string
+		want string
+	}{
+		{"default", nil, "input"},
+		{"discard", []string{"discard_unknown=true"}, "[]byte{0x3a, 3, 0x0a, 1, 'x'}"},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			fixture := generateCodegenModeFixture(t, tc.opts...)
+			writeFile(t, filepath.Join(fixture.outDir, "unknown_test.go"), strings.Replace(unknownFieldsTest, "WANT", tc.want, 1))
+			assertGeneratedCodegenModeFixtureCompiles(t, fixture.outDir, tc.name)
+		})
+	}
+}
+
+const unknownFieldsTest = `package codegenfixture
+
+import (
+	"bytes"
+	"testing"
+)
+
+func TestUnknownFields(t *testing.T) {
+	// Msg.child (7) contains Child.name (1) and unknown field 2.
+	// Unknown field 13 follows the child.
+	input := []byte{0x3a, 5, 0x0a, 1, 'x', 0x10, 2, 0x68, 1}
+	want := WANT
+	for _, decode := range []func(*Msg, []byte) error{(*Msg).UnmarshalVT, (*Msg).UnmarshalVTUnsafe} {
+		var m Msg
+		if err := decode(&m, input); err != nil {
+			t.Fatal(err)
+		}
+		got, err := m.MarshalVT()
+		if err != nil {
+			t.Fatal(err)
+		}
+		if !bytes.Equal(got, want) {
+			t.Fatalf("got %x, want %x", got, want)
+		}
+		if err := decode(&m, []byte{0x6a, 2, 1}); err == nil {
+			t.Fatal("accepted truncated unknown field")
+		}
+	}
+}
+`
+
 func TestCodegenModeRejectsUnknown(t *testing.T) {
 	root := repoRoot(t)
 	plugin := buildCurrentPlugin(t, root)
@@ -151,7 +199,7 @@ func generateCodegenModeFixture(t *testing.T, opts ...string) codegenModeFixture
 	protoPath := writeTempProto(t, codegenModeProto)
 	outDir := t.TempDir()
 
-	opt := "features=size+equal+clone+marshal+unmarshal+text,paths=source_relative"
+	opt := "features=size+equal+clone+marshal+unmarshal+unmarshal_unsafe+text,paths=source_relative"
 	if len(opts) != 0 {
 		opt += "," + strings.Join(opts, ",")
 	}
