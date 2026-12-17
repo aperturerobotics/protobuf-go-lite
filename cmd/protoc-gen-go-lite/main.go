@@ -55,6 +55,7 @@ func main() {
 	f.StringVar(&codegenMode, "codegen", string(generator.CodegenModeHelper), "code generation mode: helper or unrolled")
 	f.StringVar(&features, "features", "all", "list of features to generate (separated by '+')")
 	f.StringVar(&cfg.BuildTag, "buildTag", "", "the go:build tag to set on generated files")
+	f.BoolVar(&cfg.DiscardUnknown, "discard_unknown", false, "discard unknown fields during binary unmarshaling")
 	f.BoolVar(&cfg.Registry, "registry", false, "generate init-time message registry with flattened custom options")
 
 	protogen.Options{

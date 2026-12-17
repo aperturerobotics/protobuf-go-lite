@@ -129,6 +129,17 @@ Both modes are selected at generation time and produce normal Go packages for
 callers. They do not add a reflection registry, descriptor builder, struct tag
 interpreter, or runtime type-metadata dependency to generated fast paths.
 
+### Discarding unknown binary fields
+
+By default, `UnmarshalVT` and `UnmarshalVTUnsafe` retain unknown fields so they
+can be written back when the message is marshaled. Add `discard_unknown=true`
+to `--go-lite_opt` to skip those fields without copying them. The decoders
+still report malformed wire data.
+
+The option applies to each message type generated with it. Nested messages
+use their own generated decoders. Leave the option disabled when forwarding
+messages that may contain fields from a newer schema.
+
 ### Opt-in message registry
 
 Generated packages do not register message types by default. Add `registry=true`
